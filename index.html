@@ -203,6 +203,9 @@
   footer .foot-right { display: flex; align-items: center; gap: 18px; }
   footer .ig { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #eadfd2; color: #eadfd2; transition: background .2s, color .2s; }
   footer .ig:hover, footer .ig:focus-visible { background: #eadfd2; color: var(--ink); }
+  footer .credit { flex-basis: 100%; padding-top: 18px; border-top: 1px solid rgba(234,223,210,.2); font-size: .85rem; opacity: .8; text-align: center; }
+  footer .credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  footer .credit a:hover, footer .credit a:focus-visible { opacity: 1; color: #fff; }
   footer .ig svg { width: 22px; height: 22px; }
 
   @media (max-width: 800px) {
@@ -453,6 +456,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
       </a>
     </div>
+    <p class="credit">Webbplats av <a href="http://falkfalt.se/" target="_blank" rel="noopener">falkfalt.se</a></p>
   </div>
 </footer>
 
