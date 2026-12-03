@@ -119,6 +119,7 @@
   .poster p { margin: 0; flex: 1; }
   .when { margin: 6px 0 0; padding: 9px 14px; background: var(--bg); border-radius: 12px; font-size: .98rem; line-height: 1.4; color: var(--ink-2); }
   .poster p.when { flex: none; }
+  .when .full { display: inline-block; margin: 2px 0 4px; padding: 1px 9px; border-radius: 999px; background: var(--ink); color: var(--card); font-size: .85rem; font-weight: 600; }
   .when b { color: var(--ink); }
   .poster .btn { align-self: flex-start; margin-top: 10px; padding: 10px 24px; font-size: 1rem; }
 
@@ -289,8 +290,8 @@
           <div class="lvl-row"><span class="cacti" role="img" aria-label="Nivå 1 av 3"><img class="on" src="img/cactus.png" alt="" width="300" height="391"><img src="img/cactus.png" alt="" width="300" height="391"><img src="img/cactus.png" alt="" width="300" height="391"></span> Beginner</div>
           <h3>Nashville</h3>
           <p><b>Start your country story</b><br>Passet är för dig som precis kliver in genom saloondörren och som är helt ny i linedance, men även för dig som dansat tidigare och älskar flowet i grundstegen.</p>
-          <p class="when"><span class="slot"><b>Måndagar</b><br>Start 18 januari 2027<br>Kl 17.30–19.00 (med Malin)<br>Kl 19.15–20.45 (med Amanda)</span></p>
-          <a class="btn" href="#kontakt" data-sel="kurs-nashville">Anmäl intresse</a>
+          <p class="when"><span class="slot"><b>Måndagar</b><br>Start 18 januari 2027<br>Kl 17.30–19.00 (med Malin)<br><span class="full">Fullt – anmäl dig som reserv</span><br>Kl 19.15–20.45 (med Amanda)</span></p>
+          <a class="btn" href="#kontakt" data-sel="kurs-nashville-sen">Anmäl intresse</a>
         </article>
         <article class="poster" id="texas">
           <div class="lvl-row"><span class="cacti" role="img" aria-label="Nivå 2 av 3"><img class="on" src="img/cactus.png" alt="" width="300" height="391"><img class="on" src="img/cactus.png" alt="" width="300" height="391"><img src="img/cactus.png" alt="" width="300" height="391"></span> Intermediate</div>
@@ -419,7 +420,7 @@
           <label for="galler">Det gäller
             <select id="galler" name="galler">
               <option value="kurs">En kurs, jag är osäker på nivå</option>
-              <option value="kurs-nashville">Nashville Beginner – mån 17.30</option>
+              <option value="kurs-nashville">Nashville Beginner – mån 17.30 (fullt, reserv)</option>
               <option value="kurs-nashville-sen">Nashville Beginner – mån 19.15</option>
               <option value="kurs-texas">Texas Low Interm. – ons 17.30</option>
               <option value="kurs-texas-tors">Texas Intermediate – tors 17.30</option>
@@ -507,7 +508,7 @@
 
   // Nivåhjälp
   const text = {
-    nashville: ["Nashville Beginner", "Du börjar med grunderna i lugn takt.", "kurs-nashville", "#nashville"],
+    nashville: ["Nashville Beginner", "Du börjar med grunderna i lugn takt.", "kurs-nashville-sen", "#nashville"],
     texas: ["Texas Intermediate", "Du får nya koreografier och fler låtar att dansa till.", "kurs-texas", "#texas"],
     alabama: ["Alabama Advanced", "Du får mer utmaning, nya stegkombinationer och svårare koreografier.", "kurs-alabama", "#alabama"],
   };
